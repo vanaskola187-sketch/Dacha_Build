@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DachaBuild | Проектирование и строительство дачных домов под ключ</title>
+    <meta name="description" content="Строительство дачных домов под ключ в Москве и области. Индивидуальные проекты, экологичные материалы.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#contacts" class="sticky-call" aria-label="Перейти к контактам">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link" aria-label="На главную">
+                <div class="logo-wrapper">
+                    <img src="logo.png" alt="DachaBuild" class="logo-image" width="50" height="50" loading="lazy">
+                    <div class="logo-text">
+                        <h1>DachaBuild</h1>
+                        <p>проектирование и строительство</p>
+                    </div>
+                </div>
+            </a>
+            <button class="mobile-menu" id="mobileMenuBtn" aria-label="Меню" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#projects">Проекты дач</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#gallery">Фото работ</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-sub">ДАЧА ПОД КЛЮЧ — БЫСТРО И НАДЁЖНО</div>
+                    <h1>Дом вашей мечты<br>за 3 месяца!</h1>
+                    <p class="hero-desc">Индивидуальное проектирование, стройка из экологичных материалов, и полное благоустройство. Тепло зимой, прохлада летом.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Посмотреть проекты</a>
+                        <a href="#contacts" class="btn btn-outline">Оставить заявку</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="главное меню.png" alt="Пример дачного дома" width="800" height="600" loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="container">
+                <h2>Популярные проекты</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img src="Скандивания.png" alt="Проект Скандинавия" width="600" height="400" loading="lazy">
+                        <div class="project-info">
+                            <h3>Скандинавия</h3>
+                            <div class="project-meta">45 м² | дерево + утеплитель</div>
+                            <div class="project-price">от 1 850 000 ₽</div>
+                            <button class="btn btn-primary btn-sm btn-details" data-project-id="scandinavia">Подробнее</button>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <img src="барн 1.png" alt="Проект Барн 1" width="600" height="400" loading="lazy">
+                        <div class="project-info">
+                            <h3>Барн 1</h3>
+                            <div class="project-meta">34 м² | брус, панорамное остекление</div>
+                            <div class="project-price">от 2 340 000 ₽</div>
+                            <button class="btn btn-primary btn-sm btn-details" data-project-id="barn1">Подробнее</button>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <img src="варяг.png" alt="Проект Варяг" width="600" height="400" loading="lazy">
+                        <div class="project-info">
+                            <h3>Варяг</h3>
+                            <div class="project-meta">93 м² | ломаная конструкция крыши</div>
+                            <div class="project-price">от 2 980 000 ₽</div>
+                            <button class="btn btn-primary btn-sm btn-details" data-project-id="varyag">Подробнее</button>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <img src="баня лада.png" alt="Баня Лада" width="600" height="400" loading="lazy">
+                        <div class="project-info">
+                            <h3>Баня Лада</h3>
+                            <div class="project-meta">69 м² | каркас, печь-каменка</div>
+                            <div class="project-price">от 1 290 000 ₽</div>
+                            <button class="btn btn-primary btn-sm btn-details" data-project-id="banya-lada">Подробнее</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light" id="services">
+            <div class="container">
+                <h2>Наши услуги</h2>
+                <div class="services-grid">
+                    <div class="service-item"><i class="fas fa-drafting-compass"></i><h3>Проектирование</h3><p>Индивидуальные проекты с учетом вашего участка, 3D-визуализация и все согласования.</p></div>
+                    <div class="service-item"><i class="fas fa-hard-hat"></i><h3>Строительство под ключ</h3><p>Полный цикл: от фундамента до отделки. Фиксированная смета, сроки по договору.</p></div>
+                    <div class="service-item"><i class="fas fa-tree"></i><h3>Благоустройство</h3><p>Ландшафтный дизайн, беседки, дорожки, освещение и озеленение вашего участка.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <div class="container">
+                <h2>Фото наших работ</h2>
+                <div class="gallery-grid">
+                    <figure class="gallery-item"><img src="дача клееный брус.png" alt="Дача из клееного бруса" width="600" height="400" loading="lazy"><figcaption class="gallery-caption">Дача 65 м², материал — клееный брус</figcaption></figure>
+                    <figure class="gallery-item"><img src="гостиная с камином.png" alt="Гостиная с камином" width="600" height="400" loading="lazy"><figcaption class="gallery-caption">Уютная гостиная с камином</figcaption></figure>
+                    <figure class="gallery-item"><img src="терасса.png" alt="Терраса" width="600" height="400" loading="lazy"><figcaption class="gallery-caption">Терраса с зоной барбекю</figcaption></figure>
+                    <figure class="gallery-item"><img src="экодом.png" alt="Экодом" width="600" height="400" loading="lazy"><figcaption class="gallery-caption">Экодом</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light">
+            <div class="container">
+                <h2>Отзывы наших клиентов</h2>
+                <div class="reviews-grid">
+                    <article class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">С</div>
+                            <div class="review-meta"><strong class="review-name">Сергей Петров</strong><span class="review-location">Истринский р-н</span></div>
+                            <div class="review-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                        <p class="review-text">Заказал строительство дачи под ключ. Всё сделали за 2,5 месяца, качество отличное. Особенно порадовала фиксированная смета.</p>
+                        <div class="review-footer"><span class="review-date"><i class="far fa-calendar"></i> Октябрь 2026</span></div>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">Е</div>
+                            <div class="review-meta"><strong class="review-name">Елена Соколова</strong><span class="review-location">Новая Рига</span></div>
+                            <div class="review-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                        <p class="review-text">Проект экодома — просто огонь! Дом тёплый, материалы натуральные. Энергопотребление минимальное.</p>
+                        <div class="review-footer"><span class="review-date"><i class="far fa-calendar"></i> Сентябрь 2026</span></div>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-header">
+                            <div class="review-avatar">М</div>
+                            <div class="review-meta"><strong class="review-name">Михаил Волков</strong><span class="review-location">Подмосковье</span></div>
+                            <div class="review-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        </div>
+                        <p class="review-text">Отличная компания! Построили баню и беседку в срок, сделали ландшафтный дизайн. Рекомендую!</p>
+                        <div class="review-footer"><span class="review-date"><i class="far fa-calendar"></i> Август 2026</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contacts">
+            <div class="container">
+                <h2>Свяжитесь с нами</h2>
+                <div class="contact-block">
+                    <div class="contact-info">
+                        <h3>Обсудим ваш проект?</h3>
+                        <p>Позвоните или напишите — мы бесплатно проконсультируем и рассчитаем стоимость</p>
+                        <address class="contact-details">
+                            <p><i class="fas fa-phone-alt"></i> <a href="tel:+79519802363">+7 (951) 980-23-63</a></p>
+                            <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/79519802363">WhatsApp: +7 (951) 980-23-63</a></p>
+                            <p><i class="fas fa-envelope"></i> <a href="mailto:dachabuild@gmail.ru">dachabuild@gmail.ru</a></p>
+                        </address>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                            <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Форма с авто-скрытием сообщения -->
+                    <div class="contact-form-wrapper">
+                        <form id="callbackForm" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Ваше имя *</label>
+                                <input type="text" id="name" name="name" placeholder="Иван Иванов" required autocomplete="name">
+                                <span class="form-error" id="nameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Номер телефона *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel">
+                                <span class="form-error" id="phoneError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Комментарий</label>
+                                <textarea id="message" name="message" rows="3" placeholder="Площадь участка, пожелания по проекту..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="submitBtn">
+                                <span class="btn-text">Перезвоните мне</span>
+                                <span class="btn-loader" hidden><i class="fas fa-circle-notch fa-spin"></i></span>
+                            </button>
+                            <p class="form-note"><i class="fas fa-lock"></i> Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+                        </form>
+                        
+                        <!-- Сообщение об успехе (появляется на 4 сек) -->
+                        <div class="form-success" id="formSuccess" hidden>
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Заявка отправлена!</h3>
+                            <p>Мы перезвоним вам в течение 15 минут в рабочее время.<br>Спасибо за интерес к DachaBuild!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <div class="footer-logo-wrapper">
+                    <img src="logo.png" alt="DachaBuild" width="35" height="35" loading="lazy">
+                    <h3>DachaBuild</h3>
+                </div>
+                <p>Проектирование и строительство дачных домов под ключ</p>
+            </div>
+            <div class="footer-contacts">
+                <p><i class="fas fa-map-marker-alt"></i> Московская область, г. Мытищи</p>
+                <p><i class="far fa-clock"></i> Пн-Пт: 9:00 – 20:00</p>
+            </div>
+            <div class="footer-copyright">
+                <p>© 2026 DachaBuild. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно -->
+    <div class="project-modal" id="projectModal" hidden>
+        <div class="modal-overlay" data-close-modal></div>
+        <div class="modal-content">
+            <button class="modal-close" data-close-modal aria-label="Закрыть"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+                <div class="modal-header"><h3 id="modalTitle" class="modal-title">Название проекта</h3></div>
+                <div class="modal-image"><img id="modalImg" src="" alt="" loading="lazy"></div>
+                <div class="modal-info">
+                    <div class="info-block"><h4>Описание</h4><p id="modalDesc">Информация скоро появится</p></div>
+                    <div class="info-block"><h4>Цели проекта</h4><ul id="modalGoals" class="goals-list"><li>Информация скоро появится</li></ul></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
